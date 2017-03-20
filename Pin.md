@@ -1,6 +1,3 @@
-Pinned requests
-------
-
 Instructors have the ability to pin requests.
 
 Clicking "Pin" on a request will move the request to a separate "Pinned Requests" section on your queue. __Other instructors cannot see requests you have pinned.__ Students cannot differentiate pinned requests. Their queue will still show all unresolved requests ordered by timestamp.

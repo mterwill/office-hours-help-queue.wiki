@@ -7,7 +7,7 @@ There is a [rake task](https://github.com/mterwill/classroom-help-queue/blob/mas
 
 To invoke, on the eecs.help server in the rails root directory run:
 
-```bash
+```
 $ bundle exec rake archive_courses
 ```
 

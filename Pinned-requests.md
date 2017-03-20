@@ -9,3 +9,6 @@ Clicking "Pin" on a request will move the request to a separate "Pinned Requests
 
 #### Queue Pop and pinned requests:
 The Queue Pop button should always resolve the __top__ item on your queue. As pinned requests are displayed above the normal queue, those if any, will be resolved by Queue Pop. You will not be able to resolve other instructors' pinned requests as you cannot see them.
+
+#### Unpin:
+Unpinning a request will return it back to the queue for other instructors to see, in its original position (ordered by timestamp).

@@ -10,3 +10,5 @@ To invoke, on the eecs.help server in the rails root directory run:
 ```bash
 $ bundle exec rake archive_courses
 ```
+
+Archived courses are hidden from the main homepage and available via a small link at the top of the page. Their behavior is otherwise unaffected.

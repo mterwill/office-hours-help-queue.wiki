@@ -8,6 +8,7 @@ No promises on keeping this up to date, but it's better than nothing.
 - You'll need to add _your_ SSH key to the `deploy` user's `authorized_keys` for the deploy.
 - Check out `config/deploy.rb`. A bunch of paths are set in here.
 - Make sure the `deploy` user has appropriate permissions to the directory to which you're deploying.
+- Once everything's up and running, it's as simple as `cap production deploy`, which will grab the latest from `origin/master`, deploy a new revision to production, then activate that revision.
 
 #### Versioning/dependencies
 - We're currently using ruby 2.3.1. Consider using `rvm`.

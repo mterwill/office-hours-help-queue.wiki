@@ -32,3 +32,4 @@ No promises on keeping this up to date, but it's better than nothing.
 - If the icons on the site are broken, copy the `themes` folder from `vendor/stylesheets` into `shared/public`. There's a line in `config/deploy.rb` that will link this folder on every deploy.
 - If you change environment variables, a graceful puma restart does __not__ reload the environment.
 - Rails + puma will go to `#{deploy_dir}/current/logs/production.log`.
+- You should be able to open a `rails production console` in `#{deploy_dir}/current` and get an interpreter with all of the rails environment loaded up.

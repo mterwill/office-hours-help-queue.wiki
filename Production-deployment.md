@@ -33,3 +33,4 @@ No promises on keeping this up to date, but it's better than nothing.
 - If you change environment variables, a graceful puma restart does __not__ reload the environment.
 - Rails + puma will go to `#{deploy_dir}/current/logs/production.log`.
 - You should be able to open a `rails production console` in `#{deploy_dir}/current` and get an interpreter with all of the rails environment loaded up.
+- If you notice the statistics page broken, it's probably due to timezone conversion issues. To load timezones into MySQL see [this page](https://dev.mysql.com/doc/refman/5.5/en/time-zone-support.html).

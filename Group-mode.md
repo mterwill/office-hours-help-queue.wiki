@@ -14,3 +14,7 @@ Queues in group mode will be indicated by a badge on the student panel. When on,
 By default, any user who is not in a group will still be able to enqueue in group mode. You can enable "exclusive mode" by selecting "Only allow students in groups to enqueue" on the queue administration page. This will prevent someone who is not listed in any groups, e.g. `sarah@umich.edu` from enqueueing.
 
 Group mode and exclusive mode are not mutually exclusive. You may enable either, both, or none for a given queue. When exclusive mode is on but group mode is off, the queue simply checks that the user is in _any_ group, but ignores if there are other outstanding requests from members of the same group.
+
+The student experience when exclusive mode is on looks something like this:
+
+![image](https://user-images.githubusercontent.com/5882053/46514944-ecb2ed00-c82e-11e8-84b6-b145e02aa87d.png)

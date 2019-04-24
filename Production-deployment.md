@@ -28,6 +28,8 @@ No promises on keeping this up to date, but it's better than nothing.
   - `export FULL_HOST="https://oh.eecs.umich.edu"`
 - Make sure to lock these down!
 
+Our production server uses SystemD to start puma and populate these environment variables, the unit file is at `/etc/systemd/system/puma.service`
+
 #### Troubleshooting
 - If the icons on the site are broken, copy the `themes` folder from `vendor/stylesheets` into `shared/public`. There's a line in `config/deploy.rb` that will link this folder on every deploy.
 - If you change environment variables, a graceful puma restart does __not__ reload the environment.

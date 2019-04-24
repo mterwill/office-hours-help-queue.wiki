@@ -11,7 +11,7 @@ No promises on keeping this up to date, but it's better than nothing.
 - Once everything's up and running, it's as simple as `cap production deploy`, which will grab the latest from `origin/master`, deploy a new revision to production, then activate that revision.
 
 #### Versioning/dependencies
-- We're currently using ruby 2.3.1. Consider using `rvm`.
+- We're currently using ruby 2.6.3. Consider using `rvm`.
 - The production ActionCable expects a redis server running on localhost.
 - I'm currently proxying requests to a puma socket with nginx.
 

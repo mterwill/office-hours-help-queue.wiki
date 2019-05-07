@@ -9,6 +9,7 @@ To invoke on the eecs.help server, switch to _deploy_ user, and run the task in 
 
 ```
 $ sudo su - deploy
+$ cd /w/oh/current/
 $ bundle exec rake archive_courses
 This script will duplicate and archive all currently active courses to a term you input.
 Enter term: fa2018
